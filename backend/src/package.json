@@ -1,0 +1,7 @@
+{
+  "name": "github-explorer-backend",
+  "version": "1.0.0",
+  "description": "Lambda proxy for GitHub API",
+  "main": "index.js",
+  "dependencies": {}
+}
